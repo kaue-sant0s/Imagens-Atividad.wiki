@@ -7,3 +7,7 @@
 ![Rectangle Icon (2)](https://user-images.githubusercontent.com/85267857/157672326-148b6df2-d743-4f97-872c-f1263d988df0.png)
 
 
+
+
+![Normal Icon](https://user-images.githubusercontent.com/85267857/157676213-3b272229-9759-4339-b001-faea9fa51dc9.png)
+
